@@ -1,5 +1,3 @@
----
-
   <footer>
       <small>© 2021 Jair Neto. All rights reserved.<a href="https://www.linkedin.com/in/jair-monteiro-2a4a55aa/"
       target="_blank"></a>
