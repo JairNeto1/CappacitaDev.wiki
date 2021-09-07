@@ -1,1 +1,9 @@
-Test side bar
+- HTML
+- CSS
+- JS
+- JSON
+- CHATBOT
+- API
+- Node.js
+- Postman
+- Altu
